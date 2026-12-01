@@ -1,10 +1,10 @@
 name: together
 kind: model-provider
-version: 1.0.0
-description: Together AI — OpenAI-compatible direct API, 270+ models
-author: Pepijn Devos (pepijndevos)
+version: 1.1.0
+description: Chat models on Together AI
+author: Nutlope
 license: MIT
-homepage: https://github.com/pepijndevos/hermes-together-provider
+homepage: https://github.com/Nutlope/hermes-together-provider
+requires_hermes: ">=0.21.4"
 requires_env:
   - TOGETHER_API_KEY
-
