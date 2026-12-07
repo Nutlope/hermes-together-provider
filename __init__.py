@@ -43,4 +43,8 @@ register_provider(TogetherProfile(
         "deepseek-ai/DeepSeek-V4.1-Flash", "moonshotai/Kimi-K3", "zai-org/GLM-5.3",
         "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8", "openai/gpt-oss-120b",
     ),
+    models_dev_id="togetherai",
+    hostnames=("api.together.ai", "api.together.xyz"),
+    aggregator=True,
+    catalog_aliases=True,
 ))
