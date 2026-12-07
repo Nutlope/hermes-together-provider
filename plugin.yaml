@@ -5,6 +5,6 @@ description: Chat models on Together AI
 author: Nutlope
 license: MIT
 homepage: https://github.com/Nutlope/hermes-together-provider
-requires_hermes: ">=0.21.4"
+requires_hermes: ">=0.22.6"
 requires_env:
   - TOGETHER_API_KEY
